@@ -4,8 +4,6 @@ __pycache__/
 *.so
 
 venv/
-env/
-.venv/
 
 .pytest_cache/
 .coverage
