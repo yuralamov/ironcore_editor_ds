@@ -1,0 +1,13 @@
+{
+  "items": {
+    "fill_grass_meadow":   {"display_name": "Луг (трава)",       "display_name_en": "Grass meadow",   "bundle_path": "terrain_grass/grass_ground_2k",           "surface_type": 1, "tile_size_m": 8.0, "url": "https://polyhaven.com/a/grass_ground"},
+    "fill_grass_sparse":   {"display_name": "Сухая трава",       "display_name_en": "Sparse grass",   "bundle_path": "terrain_grass/sparse_grass_2k",           "surface_type": 1, "tile_size_m": 8.0, "url": "https://polyhaven.com/a/sparse_grass"},
+    "fill_grass_forest":   {"display_name": "Лесная почва",      "display_name_en": "Forest ground",  "bundle_path": "terrain_grass/forest_ground_04_2k",       "surface_type": 1, "tile_size_m": 8.0, "url": "https://polyhaven.com/a/forest_ground_04"},
+    "fill_asphalt":        {"display_name": "Асфальт",           "display_name_en": "Asphalt",        "bundle_path": "terrain_asphalt/asphalt_02_2k",           "surface_type": 2, "tile_size_m": 6.0, "url": "https://polyhaven.com/a/asphalt_02"},
+    "fill_dirt_mud":       {"display_name": "Грунт (грязь)",     "display_name_en": "Dirt mud",       "bundle_path": "terrain_dirt/brown_mud_02_2k",            "surface_type": 3, "tile_size_m": 6.0, "url": "https://polyhaven.com/a/brown_mud_02"},
+    "fill_swamp":          {"display_name": "Болото",            "display_name_en": "Swamp",          "bundle_path": "terrain_swamp/brown_mud_02_2k",           "surface_type": 4, "tile_size_m": 6.0},
+    "fill_deep_water":     {"display_name": "Глубокая вода",     "display_name_en": "Deep water",     "bundle_path": "terrain_water/brown_mud_leaves_01_2k",    "surface_type": 6, "tile_size_m": 6.0},
+    "fill_concrete":       {"display_name": "Бетон",             "display_name_en": "Concrete",       "bundle_path": "terrain_concrete/concrete_floor_02_2k",   "surface_type": 7, "tile_size_m": 6.0, "url": "https://polyhaven.com/a/concrete_floor_02"},
+    "fill_gravel":         {"display_name": "Щебень",            "display_name_en": "Gravel",         "bundle_path": "terrain_gravel/rocky_terrain_02_2k",      "surface_type": 8, "tile_size_m": 6.0, "url": "https://polyhaven.com/a/rocky_terrain_02"}
+  }
+}
