@@ -15,10 +15,10 @@ htmlcov/
 .vscode/
 
 # Артефакты экспорта карт — не коммитим
-#data/maps/*/
-data/
+data/maps/*/
+data/assets/*/
+
 !data/maps/.gitkeep
-!data/assets/specs/env_objects.json
 
 # Черновики
 data/drafts/*.icdraft
