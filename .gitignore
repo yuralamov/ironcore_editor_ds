@@ -16,7 +16,6 @@ htmlcov/
 
 # Артефакты экспорта карт
 data/assets/textures/
-data/assets/sky/
 
 !data/maps/.gitkeep
 
