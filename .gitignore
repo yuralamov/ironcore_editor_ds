@@ -14,9 +14,9 @@ htmlcov/
 .idea/
 .vscode/
 
-# Артефакты экспорта карт — не коммитим
-data/maps/*/
-data/assets/*/
+# Артефакты экспорта карт
+data/assets/textures/
+data/assets/sky/
 
 !data/maps/.gitkeep
 
