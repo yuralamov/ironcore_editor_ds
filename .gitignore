@@ -18,6 +18,7 @@ htmlcov/
 #data/maps/*/
 data/
 !data/maps/.gitkeep
+!data/assets/specs/env_objects.json
 
 # Черновики
 data/drafts/*.icdraft
