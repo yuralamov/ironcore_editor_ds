@@ -1,0 +1,83 @@
+{
+  "app.title": "IronCore World & Vehicle Studio (DS)",
+
+  "panel.meta": "1. Location passport [META]",
+  "panel.layers": "2. Map layers",
+  "panel.tools": "3. Tools & palette",
+  "panel.inspector": "Object inspector",
+  "panel.material": "Surface material",
+
+  "meta.name": "Map name:",
+  "meta.season_weather": "Season & weather:",
+
+  "tool.select": "Select / Move",
+  "tool.height_brush": "Height brush",
+  "tool.texture_brush": "Texture brush",
+  "tool.surface_rect": "Surface zone (rectangle)",
+  "tool.surface_line": "Road (line)",
+  "tool.vegetation_circle": "Forest (circle)",
+  "tool.obstacle_place": "Building / cover",
+  "tool.symbol_place": "Tactical symbol",
+
+  "brush_mode.RAISE": "Raise height",
+  "brush_mode.LOWER": "Lower height",
+  "brush_mode.SMOOTH": "Smooth slope",
+  "brush_mode.PLATEAU": "Plateau / Hull-Down",
+  "brush_mode.RIVER": "River bed",
+  "brush_mode.FORD": "Ford / shallow",
+  "brush_mode.FLATTEN_TO": "Flatten to height",
+
+  "label.active_tool": "Active tool:",
+  "label.brush_mode": "Height brush mode:",
+  "label.brush_radius": "Brush radius:",
+  "label.brush_strength": "Brush strength:",
+  "label.surface_type": "Surface material:",
+  "label.bundle": "Bundle:",
+  "label.sky": "Sky:",
+  "label.obstacle_asset": "Cover (Blender GLB):",
+  "label.vegetation_asset": "Forest biome:",
+  "label.symbol_asset": "Tactical symbol:",
+
+  "btn.import_osm": "Import from OSM",
+  "btn.winter_clone": "Winter clone",
+  "btn.open_map": "Open map",
+  "btn.export_map": "Export to IronCore",
+
+  "season.SUMMER": "Summer",
+  "season.AUTUMN": "Autumn",
+  "season.WINTER": "Winter",
+  "season.SPRING": "Spring",
+
+  "weather.CLEAR": "Clear",
+  "weather.RAIN": "Rain",
+  "weather.SNOW": "Snow",
+  "weather.FOG": "Fog",
+
+  "surface.1": "Grass",
+  "surface.2": "Asphalt",
+  "surface.3": "Ground",
+  "surface.4": "Swamp",
+  "surface.5": "Ford",
+  "surface.6": "Deep water",
+  "surface.7": "Concrete",
+  "surface.8": "Gravel",
+  "surface.9": "Ice",
+
+  "obstacle.barn_wood": "Wooden barn",
+  "obstacle.brick_house": "Brick house",
+  "obstacle.ruins_wall": "Ruined wall",
+  "obstacle.factory_hangar": "Factory hangar",
+  "obstacle.concrete_bunker": "Concrete bunker",
+  "obstacle.granite_rock": "Granite rock",
+
+  "vegetation.pine_forest": "Pine forest",
+  "vegetation.oak_forest": "Oak forest",
+  "vegetation.bushes": "Bushes",
+  "vegetation.tall_grass": "Tall grass",
+
+  "symbol.at_hedgehog": "Anti-tank hedgehog",
+  "symbol.dragon_teeth": "Dragon's teeth",
+  "symbol.minefield_at": "AT minefield",
+  "symbol.minefield_ap": "AP minefield",
+  "symbol.abatis": "Abatis"
+}

@@ -1,0 +1,83 @@
+{
+  "app.title": "IronCore World & Vehicle Studio (DS)",
+
+  "panel.meta": "1. Паспорт локации [META]",
+  "panel.layers": "2. Слои карты",
+  "panel.tools": "3. Инструменты и палитра",
+  "panel.inspector": "Инспектор объекта",
+  "panel.material": "Материал поверхности",
+
+  "meta.name": "Название карты:",
+  "meta.season_weather": "Сезон и погода:",
+
+  "tool.select": "Выделение / Перемещение",
+  "tool.height_brush": "Кисть рельефа",
+  "tool.texture_brush": "Кисть текстуры",
+  "tool.surface_rect": "Зона грунта (прямоугольник)",
+  "tool.surface_line": "Дорога (линия)",
+  "tool.vegetation_circle": "Лесной массив (круг)",
+  "tool.obstacle_place": "Здание / укрытие",
+  "tool.symbol_place": "Тактический знак",
+
+  "brush_mode.RAISE": "Поднять высоту",
+  "brush_mode.LOWER": "Опустить высоту",
+  "brush_mode.SMOOTH": "Сгладить склон",
+  "brush_mode.PLATEAU": "Плато / Hull-Down",
+  "brush_mode.RIVER": "Русло реки",
+  "brush_mode.FORD": "Брод / мелководье",
+  "brush_mode.FLATTEN_TO": "Выровнять высоту",
+
+  "label.active_tool": "Активный инструмент:",
+  "label.brush_mode": "Режим кисти рельефа:",
+  "label.brush_radius": "Радиус кисти:",
+  "label.brush_strength": "Сила кисти:",
+  "label.surface_type": "Материал поверхности:",
+  "label.bundle": "Комплект:",
+  "label.sky": "Небо:",
+  "label.obstacle_asset": "Укрытие (Blender GLB):",
+  "label.vegetation_asset": "Лесной биом:",
+  "label.symbol_asset": "Тактический знак:",
+
+  "btn.import_osm": "Импорт из OSM",
+  "btn.winter_clone": "Зимний клон",
+  "btn.open_map": "Открыть карту",
+  "btn.export_map": "Экспорт в IronCore",
+
+  "season.SUMMER": "Лето",
+  "season.AUTUMN": "Осень",
+  "season.WINTER": "Зима",
+  "season.SPRING": "Весна",
+
+  "weather.CLEAR": "Ясно",
+  "weather.RAIN": "Дождь",
+  "weather.SNOW": "Снег",
+  "weather.FOG": "Туман",
+
+  "surface.1": "Трава",
+  "surface.2": "Шоссе (асфальт)",
+  "surface.3": "Грунт",
+  "surface.4": "Болото",
+  "surface.5": "Брод",
+  "surface.6": "Глубокая вода",
+  "surface.7": "Бетон",
+  "surface.8": "Щебень",
+  "surface.9": "Лёд",
+
+  "obstacle.barn_wood": "Деревянный амбар",
+  "obstacle.brick_house": "Кирпичный дом",
+  "obstacle.ruins_wall": "Разрушенная стена",
+  "obstacle.factory_hangar": "Заводской ангар",
+  "obstacle.concrete_bunker": "Бетонный бункер",
+  "obstacle.granite_rock": "Гранитная скала",
+
+  "vegetation.pine_forest": "Сосновый лес",
+  "vegetation.oak_forest": "Дубовый лес",
+  "vegetation.bushes": "Кустарник",
+  "vegetation.tall_grass": "Высокая трава",
+
+  "symbol.at_hedgehog": "Противотанковый ёж",
+  "symbol.dragon_teeth": "Надолбы",
+  "symbol.minefield_at": "Минное поле ПТМ",
+  "symbol.minefield_ap": "Минное поле ППМ",
+  "symbol.abatis": "Завал"
+}
