@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+venv/
+env/
+.venv/
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+.idea/
+.vscode/
+
+# Артефакты экспорта карт — не коммитим
+data/maps/*/
+!data/maps/.gitkeep
+
+# Черновики
+data/drafts/*.icdraft
+
+# Blender
+*.blend1
+*.blend2
+
+# Системное
+.DS_Store
+Thumbs.db
+
+messages.txt
