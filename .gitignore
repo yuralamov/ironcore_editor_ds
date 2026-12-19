@@ -14,7 +14,6 @@ htmlcov/
 
 # Артефакты экспорта карт
 data/assets/textures/_archive
-data/assets/textures/terrain*/
 
 !data/maps/.gitkeep
 

@@ -1,0 +1,12 @@
+{
+  "surface_type": 3,
+  "items": {
+    "brown_mud_02_2k":          {"display_name": "Грязь тёмная",       "display_name_en": "Brown mud",          "tile_size_m": 6.0, "url": "https://polyhaven.com/a/brown_mud_02"},
+    "brown_mud_03_2k":          {"display_name": "Грязь (светлая)",    "display_name_en": "Mud light",          "tile_size_m": 6.0, "url": "https://polyhaven.com/a/brown_mud_03"},
+    "brown_mud_leaves_01_2k":   {"display_name": "Грязь с листьями",   "display_name_en": "Brown mud leaves",   "tile_size_m": 6.0, "url": "https://polyhaven.com/a/brown_mud_leaves_01"},
+    "gravelly_sand_2k":         {"display_name": "Песок с гравием",    "display_name_en": "Gravelly sand",      "tile_size_m": 5.0, "url": "https://polyhaven.com/a/gravelly_sand"},
+    "mud_cracked_dry_riverbed_002_2k": {"display_name": "Сухое русло", "display_name_en": "Cracked riverbed",   "tile_size_m": 6.0, "url": "https://polyhaven.com/a/mud_cracked_dry_riverbed_002"},
+    "muddy_tracks_2k":          {"display_name": "Грязные колеи",      "display_name_en": "Muddy tracks",       "tile_size_m": 6.0, "url": "https://polyhaven.com/a/muddy_tracks"},
+    "snow_dirt_2k":             {"display_name": "Снег",               "display_name_en": "Snow dirt",          "tile_size_m": 5.0}
+  }
+}

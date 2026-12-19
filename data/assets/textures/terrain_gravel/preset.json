@@ -1,0 +1,7 @@
+{
+  "surface_type": 8,
+  "items": {
+    "rocky_terrain_02_2k":   {"display_name": "Щебень",           "display_name_en": "Rocky terrain",   "tile_size_m": 6.0, "url": "https://polyhaven.com/a/rocky_terrain_02"},
+    "dry_riverbed_rock_2k":  {"display_name": "Каменистое русло", "display_name_en": "Dry riverbed",    "tile_size_m": 5.0, "url": "https://polyhaven.com/a/dry_riverbed_rock"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "surface_type": 1,
+  "items": {
+    "grass_ground_2k":      {"display_name": "Луг",              "display_name_en": "Grass ground",   "tile_size_m": 8.0, "url": "https://polyhaven.com/a/grass_ground"},
+    "sparse_grass_2k":      {"display_name": "Сухая трава",      "display_name_en": "Sparse grass",   "tile_size_m": 8.0, "url": "https://polyhaven.com/a/sparse_grass"},
+    "forest_ground_04_2k":  {"display_name": "Лесная почва",     "display_name_en": "Forest ground",  "tile_size_m": 8.0, "url": "https://polyhaven.com/a/forest_ground_04"},
+    "snow015_2k":           {"display_name": "Снег",             "display_name_en": "Snow",           "tile_size_m": 8.0, "url": "https://polyhaven.com/a/snow015"}
+  }
+}

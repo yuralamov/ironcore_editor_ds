@@ -1,0 +1,6 @@
+{
+  "surface_type": 4,
+  "items": {
+    "brown_mud_02_2k": {"display_name": "Болото (тёмная грязь)", "display_name_en": "Swamp mud", "tile_size_m": 6.0}
+  }
+}
