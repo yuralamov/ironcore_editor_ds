@@ -15,7 +15,8 @@ htmlcov/
 .vscode/
 
 # Артефакты экспорта карт — не коммитим
-data/maps/*/
+#data/maps/*/
+data/
 !data/maps/.gitkeep
 
 # Черновики
