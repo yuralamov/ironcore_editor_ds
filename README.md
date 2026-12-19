@@ -1,4 +1,4 @@
-# IronCore World Design Studio (ironcore-editor-ds)
+# IronCore World Design Studio (ironcore_editor_ds)
 
 Автономный кроссплатформенный редактор карт, биомов и техники для
 тактического танкового экшена **[IronCore](https://github.com/yuralamov/ironcore)**.
