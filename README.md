@@ -1,7 +1,7 @@
 # IronCore World Design Studio (ironcore-editor-ds)
 
 Автономный кроссплатформенный редактор карт, биомов и техники для
-тактического танкового экшена **IronCore**.
+тактического танкового экшена **[IronCore](https://github.com/yuralamov/ironcore)**.
 
 ## Статус (декабрь 2026)
 
@@ -95,17 +95,17 @@ Undo-история не сохраняется.
 
 ## Документация
 
-- `doc/01_SPECIFICATION.md` — формат Map Bundle (v2.0)
-- `doc/02_ARCHITECTURE_AND_PIPELINE.md` — границы Python/C, пайплайн
-- `doc/03_FUTURE_CONTRACTS.md` — техника `.icveh`, LOD, PBR
-- `doc/04_BLENDER_TEMPLATES.md` — конвенции Blender
-- `doc/05_USER_GUIDE.md` — пошаговый туториал
-- `doc/06_HOTKEYS.md` — горячие клавиши
-- `doc/07_TROUBLESHOOTING.md` — решение проблем
-- `doc/08_TEXTURE_BUNDLES.md` — как добавить комплект текстур
-- `doc/09_BLENDER_BASICS.md` — Blender для новичков
-- `doc/10_ENV_OBJECTS_SPEC.md` — спецификация `env_objects.json`
-- `doc/11_VEHICLE_MODEL_SPEC.md` — ТЗ для модели танка
+- [doc/01_SPECIFICATION.md](doc/01_SPECIFICATION.md — формат Map Bundle (v2.0)
+- [doc/02_ARCHITECTURE_AND_PIPELINE.md](doc/02_ARCHITECTURE_AND_PIPELINE.md) — границы Python/C, пайплайн
+- [doc/03_FUTURE_CONTRACTS.md](doc/03_FUTURE_CONTRACTS.md) — техника `.icveh`, LOD, PBR
+- [doc/04_BLENDER_TEMPLATES.md](doc/04_BLENDER_TEMPLATES.md) — конвенции Blender
+- [doc/05_USER_GUIDE.md](doc/05_USER_GUIDE.md) — пошаговый туториал
+- [doc/06_HOTKEYS.md](doc/06_HOTKEYS.md) — горячие клавиши
+- [doc/07_TROUBLESHOOTING.md](doc/07_TROUBLESHOOTING.md) — решение проблем
+- [doc/08_TEXTURE_BUNDLES.md](doc/08_TEXTURE_BUNDLES.md) — как добавить комплект текстур
+- [doc/09_BLENDER_BASICS.md](doc/09_BLENDER_BASICS.md) — Blender для новичков
+- [doc/10_ENV_OBJECTS_SPEC.md](doc/10_ENV_OBJECTS_SPEC.md) — спецификация `env_objects.json`
+- [doc/11_VEHICLE_MODEL_SPEC.md](doc/11_VEHICLE_MODEL_SPEC.md) — ТЗ для модели танка
 
 ## Лицензия
 

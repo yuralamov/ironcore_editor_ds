@@ -12,7 +12,7 @@ htmlcov/
 .idea/
 .vscode/
 
-# Артефакты экспорта карт
+# Артефакты
 data/assets/textures/_archive
 
 !data/maps/.gitkeep
